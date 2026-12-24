@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://danseotools.github.io/sitemap.xml
